@@ -1,0 +1,9 @@
+{
+  "metrics": {
+    "retrieval.hit_rate@k": 1.0,
+    "retrieval.mrr": 1.0,
+    "generation.answer_correctness": 1.0,
+    "generation.faithfulness": 1.0,
+    "generation.abstention_accuracy": 1.0
+  }
+}

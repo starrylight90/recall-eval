@@ -1,0 +1,17 @@
+[
+ {"q": "How long do customers have to request a refund?", "must_contain": "30 days", "answer_has": ["30 days"]},
+ {"q": "How are refunds for annual plans calculated?", "must_contain": "prorated", "answer_has": ["prorated"]},
+ {"q": "Can support refund an enterprise contract?", "must_contain": "account executive", "answer_has": ["account executive"]},
+ {"q": "How fast must the primary on-call acknowledge a page?", "must_contain": "5 minutes", "answer_has": ["5 minutes"]},
+ {"q": "When does a page escalate to the engineering manager?", "must_contain": "15 minutes", "answer_has": ["15 minutes"]},
+ {"q": "How soon is a postmortem due after a severity 1 incident?", "must_contain": "5 business days", "answer_has": ["5 business days"]},
+ {"q": "What share of traffic does the canary receive?", "must_contain": "5 percent", "answer_has": ["5 percent"]},
+ {"q": "What error rate triggers an automatic rollback?", "must_contain": "2 percent", "answer_has": ["2 percent"]},
+ {"q": "When are deploys frozen?", "must_contain": "Fridays", "answer_has": ["Fridays"]},
+ {"q": "How often are production secrets rotated?", "must_contain": "90 days", "answer_has": ["90 days"]},
+ {"q": "How quickly must a leaked key be rotated?", "must_contain": "1 hour", "answer_has": ["1 hour"]},
+ {"q": "What do employees need for single sign-on?", "must_contain": "hardware security keys", "answer_has": ["hardware security keys"]},
+ {"q": "What is the company vacation policy?", "answerable": false},
+ {"q": "Who is the CEO?", "answerable": false},
+ {"q": "Which cloud region hosts the database?", "answerable": false}
+]
